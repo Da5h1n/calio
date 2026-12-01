@@ -6,8 +6,11 @@ import net.fabricmc.fabric.api.resource.ResourceManagerHelper;
 import net.minecraft.resource.ResourceType;
 import net.minecraft.util.Identifier;
 
-import java.util.*;
+import java.util.HashMap;
+import java.util.LinkedList;
+import java.util.List;
 import java.util.function.Consumer;
+
 /**
  * @deprecated  Deprecated in favour of using Fabric's IdentifiableResourceReloadListener.
  *              To establish an `after` dependency, simply add the other reload listener's identifier

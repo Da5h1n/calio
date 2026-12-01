@@ -1,7 +1,7 @@
 package io.github.apace100.calio;
 
 import com.google.common.collect.ImmutableMap;
-import net.minecraft.registry.*;
+import net.minecraft.registry.DynamicRegistryManager;
 import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.registry.tag.TagKey;
 import net.minecraft.server.DataPackContents;

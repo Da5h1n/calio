@@ -4,7 +4,11 @@ import com.mojang.serialization.DynamicOps;
 import io.github.apace100.calio.CalioServer;
 import io.github.apace100.calio.mixin.CachedRegistryInfoGetterAccessor;
 import io.github.apace100.calio.mixin.RegistryOpsAccessor;
-import net.minecraft.registry.*;
+import net.minecraft.registry.Registry;
+import net.minecraft.registry.RegistryEntryLookup;
+import net.minecraft.registry.RegistryKey;
+import net.minecraft.registry.RegistryOps;
+import net.minecraft.registry.RegistryWrapper;
 
 import java.util.Optional;
 

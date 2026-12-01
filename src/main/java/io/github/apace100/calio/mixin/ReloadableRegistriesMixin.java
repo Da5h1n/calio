@@ -1,7 +1,9 @@
 package io.github.apace100.calio.mixin;
 
 import io.github.apace100.calio.Calio;
-import net.minecraft.registry.*;
+import net.minecraft.registry.CombinedDynamicRegistries;
+import net.minecraft.registry.ReloadableRegistries;
+import net.minecraft.registry.ServerDynamicRegistryType;
 import net.minecraft.resource.ResourceManager;
 import net.minecraft.util.Unit;
 import org.spongepowered.asm.mixin.Mixin;
