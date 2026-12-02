@@ -1,13 +1,11 @@
 {
 	"required": true,
 	"minVersion": "0.8",
-	"package": "io.github.apace100.calio.mixin",
+	"package": "uk.da5h1n.calio.mixin",
 	"compatibilityLevel": "JAVA_16",
 	"mixins": [
 		"CachedRegistryInfoGetterAccessor",
 		"DataPackContentsMixin",
-		"IngredientAccessor",
-		"IngredientAccessor$EntryAccessor",
 		"ItemStackAccessor",
 		"RegistryEntryListBackedAccessor",
 		"RegistryEntryListNamedAccessor",
@@ -15,7 +13,6 @@
 		"ReloadableRegistriesMixin",
 		"ResourceConditionTypeMixin",
 		"TagEntryAccessor",
-		"TagManagerLoaderMixin",
 		"WeightedListAccessor",
 		"WeightedListEntryAccessor"
 	],
